@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro – Feira Comunitária</title>
+</head>
+<body>
+    <header>
+        <h1>Cadastro de Visitantes</h1>
+        <nav>
+            <a href="../index.html">Início</a> |
+            <a href="produtos.html">Produtos</a> |
+            <a href="eventos.html">Eventos</a> |
+            <a href="cadastro.html">Cadastro</a> |
+            <a href="mapa.html">Mapa</a>
+        </nav>
+    </header>
+
+    <main>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                <label>Nome: <input type="text" name="nome"></label><br><br>
+                <label>Email: <input type="email" name="email"></label><br><br>
+                <label>Senha: <input type="password" name="senha"></label><br><br>
+                <label>Idade: <input type="number" name="idade"></label><br><br>
+                <label>Data de Nascimento: <input type="date" name="nascimento"></label><br><br>
+                <label>Cor Favorita: <input type="color" name="cor"></label><br><br>
+                <label>Foto: <input type="file" name="foto"></label><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferências</legend>
+                <label>Fruta favorita:
+                    <select name="fruta">
+                        <option>Maçã</option>
+                        <option>Banana</option>
+                        <option>Uva</option>
+                        <option>Manga</option>
+                    </select>
+                </label><br><br>
+
+                <p>Tipo de visitante:</p>
+                <label><input type="radio" name="tipo" value="morador">Morador</label>
+                <label><input type="radio" name="tipo" value="turista">Turista</label><br><br>
+
+                <label><input type="checkbox" name="termos">Aceito os termos da feira</label><br><br>
+
+                <label>Nível de interesse:
+                    <input type="range" name="interesse" min="0" max="10">
+                </label><br><br>
+            </fieldset>
+
+            <input type="submit" value="Enviar Cadastro">
+        </form>
+    </main>
+
+    <footer>
+        <p>Obrigado por se cadastrar e apoiar a feira!</p>
+    </footer>
+</body>
+</html>
